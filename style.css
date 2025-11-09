@@ -1,0 +1,26 @@
+﻿/* style.css */
+:root { --blue:#007acc; --dark:#03396c; --card-bg:#ffffff; }
+*{box-sizing:border-box}
+body{
+  font-family:Inter, Arial, sans-serif;
+  margin:0;
+  background: linear-gradient(to bottom,#e8f7ff,#d9eefc);
+  color:var(--dark);
+  padding:10px 12px;
+}
+header{ text-align:center; padding:14px 0; background:var(--blue); color:#fff; border-radius:8px; margin-bottom:12px;}
+.home{display:flex;flex-direction:column;gap:14px;align-items:center}
+.card{width:90%;max-width:360px;background:var(--blue);color:#fff;padding:18px;border-radius:14px;display:flex;flex-direction:column;align-items:center;cursor:pointer;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.card i{margin-bottom:8px}
+.form-card{background:var(--card-bg);color:var(--dark);box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+form.form-card, .form-card{padding:14px;border-radius:12px}
+input{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #d0d7df}
+button{background:var(--blue);color:#fff;border:none;padding:10px;border-radius:8px;cursor:pointer;margin-top:6px}
+.info{margin-top:10px;color:green}
+table{width:100%;border-collapse:collapse;margin-top:8px;background:#fff;border-radius:8px;overflow:hidden}
+th,td{padding:8px;border:1px solid #eee;text-align:center;font-size:14px}
+@media(max-width:600px){
+  body{padding:10px}
+  th,td{font-size:12px;padding:6px}
+  .card{padding:14px}
+}
